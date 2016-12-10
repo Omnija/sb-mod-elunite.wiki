@@ -22,5 +22,12 @@
 <td align="center">armor</td>
 <td></td>
 </tr>
+
+<tr>
+<td align="center"><strong>Identity Disc</strong></td>
+<td align="center">identity-disc</td>
+<td align="center">Disc</td>
+<td></td>
+</tr>
 </tbody>
 </table>
