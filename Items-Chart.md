@@ -1,4 +1,4 @@
-<p>A Chart of our Custom Items</p>
+<p>A Chart of our Race Items & Objects</p>
 <table>
 <thead>
 <tr>
