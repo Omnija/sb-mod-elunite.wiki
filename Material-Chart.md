@@ -3,7 +3,7 @@
 <thead>
 <tr>
 <th align="center">Name</th>
-<th align="center">ItemID</th>
+<th align="center">MaterialID</th>
 <th align="center">Type</th>
 <th>Image</th>
 </tr>
@@ -11,9 +11,9 @@
 
 <tbody>
 <tr>
-<td align="center"><strong></strong></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center"><strong>gridmaterial</strong></td>
+<td align="center">35250</td>
+<td align="center">block</td>
 <td></td>
 </tr>
 </tbody>
