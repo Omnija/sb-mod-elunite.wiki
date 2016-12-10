@@ -11,9 +11,15 @@
 
 <tbody>
 <tr>
-<td align="center"><strong></strong></td>
-<td align="center"></td>
-<td align="center"></td>
+<td align="center"><strong>Transparent Suit</strong></td>
+<td align="center">circuitry0chest</td>
+<td align="center">armor</td>
+<td></td>
+</tr>
+<tr>
+<td align="center"><strong>Transparent Suit</strong></td>
+<td align="center">circuitry0legs</td>
+<td align="center">armor</td>
 <td></td>
 </tr>
 </tbody>
