@@ -1,18 +1,18 @@
-<p>List of Items and IDS</p>
+<p>A Chart of our Race Materials</p>
 <table>
 <thead>
 <tr>
-<th align="center">item</th>
-<th align="center">command</th>
-<th align="center"></th>
-<th></th>
+<th align="center">Name</th>
+<th align="center">ItemID</th>
+<th align="center">Type</th>
+<th>Image</th>
 </tr>
 </thead>
 
 <tbody>
 <tr>
-<td align="center"><strong>item</strong></td>
-<td align="center">command</td>
+<td align="center"><strong></strong></td>
+<td align="center"></td>
 <td align="center"></td>
 <td></td>
 </tr>
